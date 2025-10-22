@@ -1,0 +1,16 @@
+[28-Nov-2024 18:08:06 UTC] PHP Fatal error:  Uncaught Error: Interface "JsonSchema\Constraints\TypeCheck\TypeCheckInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Constraints/TypeCheck/StrictTypeCheck.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Constraints/TypeCheck/StrictTypeCheck.php on line 5
+[28-Nov-2024 18:08:10 UTC] PHP Fatal error:  Uncaught Error: Interface "JsonSchema\Constraints\TypeCheck\TypeCheckInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Constraints/TypeCheck/LooseTypeCheck.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Constraints/TypeCheck/LooseTypeCheck.php on line 5
+[03-Mar-2025 20:49:36 UTC] PHP Fatal error:  Uncaught Error: Interface "JsonSchema\Constraints\TypeCheck\TypeCheckInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Constraints/TypeCheck/LooseTypeCheck.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Constraints/TypeCheck/LooseTypeCheck.php on line 5
+[03-Mar-2025 20:49:40 UTC] PHP Fatal error:  Uncaught Error: Interface "JsonSchema\Constraints\TypeCheck\TypeCheckInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Constraints/TypeCheck/StrictTypeCheck.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Constraints/TypeCheck/StrictTypeCheck.php on line 5

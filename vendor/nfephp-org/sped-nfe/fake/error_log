@@ -1,0 +1,264 @@
+[28-Nov-2024 17:31:39 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:31:39 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:31:39 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazEPP.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazEPP.php on line 33
+[28-Nov-2024 17:31:42 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:31:42 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:31:42 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazEPEC.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazEPEC.php on line 34
+[28-Nov-2024 17:31:46 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:31:46 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:31:46 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazECPP.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazECPP.php on line 33
+[28-Nov-2024 17:31:50 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:31:50 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:31:50 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCsc.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCsc.php on line 33
+[28-Nov-2024 17:31:54 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:31:54 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:31:54 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCCe.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCCe.php on line 33
+[28-Nov-2024 17:31:58 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:31:58 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:31:58 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazDistDfe.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazDistDfe.php on line 33
+[28-Nov-2024 17:32:02 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:02 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:02 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCancela.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCancela.php on line 33
+[28-Nov-2024 17:32:06 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:06 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:06 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazDownload.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazDownload.php on line 33
+[28-Nov-2024 17:32:10 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:10 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:10 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCadastro.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCadastro.php on line 33
+[28-Nov-2024 17:32:18 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:18 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:18 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazStatusNfe.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazStatusNfe.php on line 33
+[28-Nov-2024 17:32:22 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:22 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:22 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazManifesta.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazManifesta.php on line 33
+[28-Nov-2024 17:32:30 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:30 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:30 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazEnviaLote.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazEnviaLote.php on line 33
+[28-Nov-2024 17:32:32 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:32 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:32 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazInutiliza.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazInutiliza.php on line 33
+[28-Nov-2024 17:32:34 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:34 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:34 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazConsultaChave.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazConsultaChave.php on line 33
+[28-Nov-2024 17:32:38 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:38 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:38 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazConcilicacao.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazConcilicacao.php on line 32
+[28-Nov-2024 17:32:46 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:46 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:46 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazInutiliza_CPF_MT.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazInutiliza_CPF_MT.php on line 33
+[28-Nov-2024 17:32:50 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:50 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:50 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazInsucessoEntrega.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazInsucessoEntrega.php on line 33
+[28-Nov-2024 17:32:54 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:54 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:54 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazConsultaRecibo.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazConsultaRecibo.php on line 33
+[28-Nov-2024 17:32:58 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:58 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:32:58 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazAtorInteressado.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazAtorInteressado.php on line 33
+[28-Nov-2024 17:33:02 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:33:02 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:33:02 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazComprovanteEntrega.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazComprovanteEntrega.php on line 33
+[28-Nov-2024 17:33:06 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:33:06 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:33:06 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCancelaPorSubstituicao.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCancelaPorSubstituicao.php on line 33
+[28-Nov-2024 17:33:10 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:33:10 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[28-Nov-2024 17:33:10 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCancelarComprovanteEntrega.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCancelarComprovanteEntrega.php on line 33
+[03-Mar-2025 19:51:32 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:51:32 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:51:32 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCCe.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCCe.php on line 33
+[03-Mar-2025 19:51:36 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:51:36 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:51:36 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCsc.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCsc.php on line 33
+[03-Mar-2025 19:51:40 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:51:40 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:51:40 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazECPP.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazECPP.php on line 33
+[03-Mar-2025 19:51:44 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:51:44 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:51:44 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazEPEC.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazEPEC.php on line 34
+[03-Mar-2025 19:51:48 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:51:48 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:51:48 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazEPP.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazEPP.php on line 33
+[03-Mar-2025 19:51:52 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:51:52 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:51:52 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCancela.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCancela.php on line 33
+[03-Mar-2025 19:51:56 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:51:56 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:51:56 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazDistDfe.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazDistDfe.php on line 33
+[03-Mar-2025 19:52:00 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:00 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:00 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCadastro.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCadastro.php on line 33
+[03-Mar-2025 19:52:04 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:04 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:04 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazDownload.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazDownload.php on line 33
+[03-Mar-2025 19:52:08 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:08 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:08 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazInutiliza.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazInutiliza.php on line 33
+[03-Mar-2025 19:52:12 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:12 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:12 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazManifesta.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazManifesta.php on line 33
+[03-Mar-2025 19:52:16 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:16 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:16 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazStatusNfe.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazStatusNfe.php on line 33
+[03-Mar-2025 19:52:24 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:24 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:24 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazEnviaLote.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazEnviaLote.php on line 33
+[03-Mar-2025 19:52:32 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:32 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:32 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazConcilicacao.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazConcilicacao.php on line 32
+[03-Mar-2025 19:52:36 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:36 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:36 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazConsultaChave.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazConsultaChave.php on line 33
+[03-Mar-2025 19:52:40 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:40 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:40 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazInsucessoEntrega.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazInsucessoEntrega.php on line 33
+[03-Mar-2025 19:52:44 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:44 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:44 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazInutiliza_CPF_MT.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazInutiliza_CPF_MT.php on line 33
+[03-Mar-2025 19:52:48 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:48 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:48 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazAtorInteressado.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazAtorInteressado.php on line 33
+[03-Mar-2025 19:52:52 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:52 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:52 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazConsultaRecibo.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazConsultaRecibo.php on line 33
+[03-Mar-2025 19:52:56 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:56 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:52:56 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazComprovanteEntrega.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazComprovanteEntrega.php on line 33
+[03-Mar-2025 19:53:00 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:53:00 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:53:00 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCancelaPorSubstituicao.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCancelaPorSubstituicao.php on line 33
+[03-Mar-2025 19:53:04 UTC] PHP Warning:  include(/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:53:04 UTC] PHP Warning:  include(): Failed opening '/home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/vendor/autoload.php' for inclusion (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/bootstrap.php on line 3
+[03-Mar-2025 19:53:04 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\Common\Soap\SoapFake" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCancelarComprovanteEntrega.php:33
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/fake/fakeSefazCancelarComprovanteEntrega.php on line 33

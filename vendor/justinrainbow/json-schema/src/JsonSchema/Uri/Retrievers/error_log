@@ -1,0 +1,32 @@
+[28-Nov-2024 18:08:22 UTC] PHP Fatal error:  Uncaught Error: Class "JsonSchema\Uri\Retrievers\AbstractRetriever" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/PredefinedArray.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/PredefinedArray.php on line 19
+[28-Nov-2024 18:08:26 UTC] PHP Fatal error:  Uncaught Error: Class "JsonSchema\Uri\Retrievers\AbstractRetriever" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/FileGetContents.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/FileGetContents.php on line 19
+[28-Nov-2024 18:08:30 UTC] PHP Fatal error:  Uncaught Error: Class "JsonSchema\Uri\Retrievers\AbstractRetriever" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/Curl.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/Curl.php on line 20
+[28-Nov-2024 18:08:34 UTC] PHP Fatal error:  Uncaught Error: Interface "JsonSchema\Uri\Retrievers\UriRetrieverInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/AbstractRetriever.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/AbstractRetriever.php on line 16
+[03-Mar-2025 20:49:52 UTC] PHP Fatal error:  Uncaught Error: Interface "JsonSchema\Uri\Retrievers\UriRetrieverInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/AbstractRetriever.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/AbstractRetriever.php on line 16
+[03-Mar-2025 20:49:56 UTC] PHP Fatal error:  Uncaught Error: Class "JsonSchema\Uri\Retrievers\AbstractRetriever" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/Curl.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/Curl.php on line 20
+[03-Mar-2025 20:50:00 UTC] PHP Fatal error:  Uncaught Error: Class "JsonSchema\Uri\Retrievers\AbstractRetriever" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/FileGetContents.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/FileGetContents.php on line 19
+[03-Mar-2025 20:50:04 UTC] PHP Fatal error:  Uncaught Error: Class "JsonSchema\Uri\Retrievers\AbstractRetriever" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/PredefinedArray.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/justinrainbow/json-schema/src/JsonSchema/Uri/Retrievers/PredefinedArray.php on line 19

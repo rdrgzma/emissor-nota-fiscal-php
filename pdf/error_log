@@ -1,0 +1,5 @@
+[17-Dec-2024 11:15:41 UTC] PHP Warning:  require(pdf/vendor/autoload.php): Failed to open stream: No such file or directory in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/pdf/danfe.php on line 6
+[17-Dec-2024 11:15:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'pdf/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php80/root/usr/share/pear') in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/pdf/danfe.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/pdf/danfe.php on line 6

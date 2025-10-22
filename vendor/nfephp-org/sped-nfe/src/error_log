@@ -1,0 +1,8 @@
+[28-Nov-2024 17:33:34 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\NFe\Common\Tools" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Tools.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Tools.php on line 28
+[03-Mar-2025 19:53:28 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\NFe\Common\Tools" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Tools.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Tools.php on line 28

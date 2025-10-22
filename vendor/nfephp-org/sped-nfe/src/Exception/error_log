@@ -1,0 +1,52 @@
+[27-Nov-2024 18:00:30 UTC] PHP Fatal error:  Uncaught Error: Interface "NFePHP\NFe\Exception\ExceptionInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/DocumentsException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/DocumentsException.php on line 14
+[28-Nov-2024 17:34:46 UTC] PHP Fatal error:  Uncaught Error: Interface "NFePHP\NFe\Exception\ExceptionInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/RuntimeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/RuntimeException.php on line 14
+[28-Nov-2024 17:34:50 UTC] PHP Fatal error:  Uncaught Error: Interface "NFePHP\NFe\Exception\ExceptionInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/ParserException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/ParserException.php on line 14
+[28-Nov-2024 17:34:54 UTC] PHP Fatal error:  Uncaught Error: Interface "NFePHP\NFe\Exception\ExceptionInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/LogicException.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/LogicException.php on line 13
+[28-Nov-2024 17:34:58 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\NFe\Exception\RuntimeException" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/IOException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/IOException.php on line 14
+[28-Nov-2024 17:36:38 UTC] PHP Fatal error:  Uncaught Error: Interface "NFePHP\NFe\Exception\ExceptionInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/InvalidArgumentException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/InvalidArgumentException.php on line 14
+[28-Nov-2024 17:36:46 UTC] PHP Fatal error:  Uncaught Error: Interface "NFePHP\NFe\Exception\ExceptionInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/DocumentsException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/DocumentsException.php on line 14
+[03-Mar-2025 19:54:48 UTC] PHP Fatal error:  Uncaught Error: Class "NFePHP\NFe\Exception\RuntimeException" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/IOException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/IOException.php on line 14
+[03-Mar-2025 19:54:52 UTC] PHP Fatal error:  Uncaught Error: Interface "NFePHP\NFe\Exception\ExceptionInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/LogicException.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/LogicException.php on line 13
+[03-Mar-2025 19:54:56 UTC] PHP Fatal error:  Uncaught Error: Interface "NFePHP\NFe\Exception\ExceptionInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/ParserException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/ParserException.php on line 14
+[03-Mar-2025 19:55:00 UTC] PHP Fatal error:  Uncaught Error: Interface "NFePHP\NFe\Exception\ExceptionInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/RuntimeException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/RuntimeException.php on line 14
+[03-Mar-2025 19:56:32 UTC] PHP Fatal error:  Uncaught Error: Interface "NFePHP\NFe\Exception\ExceptionInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/DocumentsException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/DocumentsException.php on line 14
+[03-Mar-2025 19:56:40 UTC] PHP Fatal error:  Uncaught Error: Interface "NFePHP\NFe\Exception\ExceptionInterface" not found in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/InvalidArgumentException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/aulasplataformaf/integracao.aulas.plataformafly.com.br/vendor/nfephp-org/sped-nfe/src/Exception/InvalidArgumentException.php on line 14
